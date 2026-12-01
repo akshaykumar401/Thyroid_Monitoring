@@ -44,8 +44,8 @@
 // 1. NETWORK & FLASK SERVER SETTINGS
 // =====================================================
 
-const char* WIFI_SSID     = "Hanuman ";
-const char* WIFI_PASSWORD = "ak12344321kr";
+const char* WIFI_SSID     = "billa";
+const char* WIFI_PASSWORD = "riteshmodi";
 
 // Constant Flask server URL
 const char* SERVER = "https://thyroid-monitoring.vercel.app";
